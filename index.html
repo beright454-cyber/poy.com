@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subrata Mondal | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero-section">
+        <h1 class="animated-name">Subrata Mondal</h1>
+        <p class="subtitle">Industrial Sandblaster | Spray Painter | AI Web Developer</p>
+    </header>
+
+    <main>
+        <div class="portfolio-grid" id="portfolio-grid">
+            </div>
+    </main>
+
+    <div id="details-modal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-btn" onclick="closeModal('details-modal')">&times;</span>
+            <h2 id="modal-title">Project Details</h2>
+            <div id="modal-body" class="modal-links"></div>
+        </div>
+    </div>
+
+    <div id="add-modal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-btn" onclick="closeModal('add-modal')">&times;</span>
+            <h2>Add New Code / Link</h2>
+            <form id="add-form">
+                <input type="hidden" id="target-section">
+                <div class="input-group">
+                    <label>Title (e.g., GitHub Repo, AI Script):</label>
+                    <input type="text" id="new-title" required placeholder="Enter title">
+                </div>
+                <div class="input-group">
+                    <label>URL or Embedded HTML Code:</label>
+                    <textarea id="new-code" rows="4" required placeholder="https://github.com/... or <iframe>..."></textarea>
+                </div>
+                <button type="submit" class="glow-btn">Save Content</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
